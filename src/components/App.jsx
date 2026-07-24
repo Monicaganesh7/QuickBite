@@ -103,11 +103,9 @@ function App() {
 
 let app = ReactDOM.createRoot(document.getElementById("app"));
 app.render(
-    <BrowserRouter>
-        <Provider store={appStore}>
-            <App />
-        </Provider>
-
-
-    </BrowserRouter>
+<BrowserRouter basename="/QuickBite">
+    <Provider store={appStore}>
+        <App />
+    </Provider>
+</BrowserRouter>
 );
